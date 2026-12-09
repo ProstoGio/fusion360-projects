@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 *.pyo
 *.py
+!tools/add-project/*.py
 
 # OS junk
 .DS_Store

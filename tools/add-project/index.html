@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="portfolio-token" content="{{TOKEN}}">
+  <title>Add a project · Fusion 360 Portfolio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="app-bar">
+    <div class="app-bar-inner">
+      <p>Fusion 360 Portfolio</p>
+      <button id="quit" type="button" class="quiet">Close app</button>
+    </div>
+  </header>
+  <main>
+    <h1>Add a project</h1>
+    <form id="project-form" autocomplete="off">
+      <div class="project-name">
+        <label for="title">Project name</label>
+        <input id="title" name="title" maxlength="100" placeholder="e.g. Desk Lamp" required>
+      </div>
+      <div class="columns">
+        <div class="media-column">
+          <section class="panel" aria-labelledby="files-heading">
+            <h2 id="files-heading">Model files</h2>
+            <div class="file-row">
+              <label for="step">STEP export</label>
+              <input id="step" name="step" type="file" accept=".step,.stp" required>
+            </div>
+            <div class="file-row">
+              <label for="stl">STL export</label>
+              <input id="stl" name="stl" type="file" accept=".stl" required>
+            </div>
+            <div class="file-row">
+              <label for="render">Render <span>JPEG, PNG, or WebP</span></label>
+              <input id="render" name="render" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" required>
+            </div>
+            <div class="preview">
+              <span id="preview-empty">Render preview</span>
+              <img id="preview-image" alt="Selected render preview" hidden>
+            </div>
+          </section>
+          <details class="panel gemini">
+            <summary>Draft with Gemini</summary>
+            <div class="gemini-fields">
+              <label for="key">Gemini API key</label>
+              <input id="key" type="password" name="key" placeholder="Paste your Gemini API key" maxlength="512" autocomplete="off">
+              <p class="hint">Gemini receives the render and text from this form. Your key is kept in this tab.</p>
+              <div class="gemini-actions">
+                <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Get an API key</a>
+                <button id="generate" type="button" class="secondary">Generate draft</button>
+              </div>
+            </div>
+          </details>
+        </div>
+        <section class="panel writeup" aria-labelledby="writeup-heading">
+          <h2 id="writeup-heading">Project write-up</h2>
+          <label for="caption">Gallery caption</label>
+          <input id="caption" name="caption" maxlength="160" placeholder="One short sentence" required>
+          <label for="overview">Overview</label>
+          <textarea id="overview" name="overview" rows="4" maxlength="1000" required></textarea>
+          <label for="notes">Design notes <span>Optional</span></label>
+          <textarea id="notes" name="notes" rows="6" maxlength="2500"></textarea>
+          <label for="alt">Image description <span>Optional</span></label>
+          <input id="alt" name="alt" maxlength="200" placeholder="Describe what the render shows">
+        </section>
+      </div>
+      <div class="footer">
+        <p class="status" id="status" role="status">Projects are saved to your local portfolio.</p>
+        <button id="open-folder" class="secondary" type="button" hidden>Open folder</button>
+        <button id="save" type="submit" class="primary">Add to gallery</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
