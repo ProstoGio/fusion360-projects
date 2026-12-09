@@ -1,18 +1,15 @@
 # Water Bottle
 
-A 3D model of a standard water bottle featuring a functional cap and thread design.
+A screw-cap bottle study with a ribbed body and a separate cap.
 
-## Overview
-This project serves as an exploration of CAD modeling for standard consumer packaging, specifically focusing on the implementation of bottle threads. The design was based on general reference dimensions, though users should be aware that the thread tolerances between the cap and bottle neck may require adjustment.
+[Open STEP](water-bottle.step) · [Get STL](water-bottle.stl)
 
-## Files
-| File | Description |
-| :--- | :--- |
-| water-bottle.step | The primary 3D model file for the bottle and cap assembly. |
-| water-bottle.stl | A triangulated mesh version of the model ready for slicing. |
-| render.png | A visual representation of the final design. |
+![Ribbed bottle rendered with its cap beside it](renders/cover.jpg)
 
-## Notes
-* Dimensions were sourced from "dimensions.com".
-* The design includes integrated threads, though the chosen radii for the cap and bottle neck may contain dimensional inaccuracies.
-* Users should verify thread fitment before printing.
+## Design notes
+
+General dimensions from Dimensions.com provided the starting point for the bottle’s proportions. The model includes threads on the cap and neck. Check their clearance before printing the assembly.
+
+The STL is available for download from its file page.
+
+[Back to the gallery](../../README.md#model-gallery)

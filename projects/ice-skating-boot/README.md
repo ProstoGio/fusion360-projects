@@ -1,18 +1,27 @@
 # Ice Skating Boot
 
-A 3D model of an ice skating boot designed using surface modeling techniques.
+A figure skate study focused on the curved boot shell and the shape of the blade assembly.
 
-## Overview
-This project features a 3D model of an ice skating boot developed as an entry-level footwear design study. The geometry was constructed using reference images and side sketches, utilizing surface modeling to define the form before thickening the surfaces into solid bodies. The front of the rail features the engraved text "Камила Валиева."
+[Open STEP](ice-skating-boot.step) · [View STL](ice-skating-boot.stl)
 
-## Files
-| File | Description |
-| :--- | :--- |
-| ice-skating-boot.step | The primary 3D model file for the ice skating boot. |
-| ice-skating-boot.stl | Mesh representation of the boot for 3D printing applications. |
-| render.png | A visual reference image of the completed model. |
+![Side view of the modeled skate boot and blade](renders/cover.jpg)
 
-## Notes
-*   Developed as a preliminary study following initial footwear modeling practice.
-*   The model does not currently include shoelaces, internal padding, or advanced fine details.
-*   Features custom engraved text on the rail.
+## Design notes
+
+Side sketches and reference images guided the boot profile. The outer form was built with surfaces, then thickened into solid geometry. The front of the blade rail carries the engraving “Камила Валиева.” The shell simplifies the footwear details and leaves out the laces and interior padding.
+
+## Additional view
+
+![Rear three-quarter view of the skate boot showing the opening and blade](renders/rear-three-quarter.jpg)
+
+## Modeling references
+
+- [Orthographic views](references/orthographic-views.jpg)
+- [Technical reference sheet](references/technical-sheet.jpg)
+- [Side view](references/side-view.jpg)
+- [Rear view](references/rear-view.jpg)
+- [Top view](references/top-view.jpg)
+- [Sole detail](references/sole-detail.jpg)
+- [Sole reference](references/sole-reference.jpg)
+
+[Back to the gallery](../../README.md#model-gallery)

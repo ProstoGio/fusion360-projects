@@ -1,17 +1,13 @@
 # Golden Mug
-A 3D-printable model of a mug featuring an embossed "JinJii" logo and an integrated handle.
 
-## Overview
-This project consists of a 3D model designed for additive manufacturing. The design includes a cylindrical body with an embossed "JinJii" wordmark on the exterior surface and a functional handle.
+A cylindrical mug with an integrated loop handle and an embossed JinJii wordmark.
 
-## Files
-| File | Description |
-| :--- | :--- |
-| golden-mug.step | The primary CAD model for editing or reference. |
-| golden-mug.stl | The mesh file prepared for 3D printing. |
-| render.png | A visual representation of the final design. |
+[Open STEP](golden-mug.step) · [View STL](golden-mug.stl)
 
-## Notes
-* The model includes an embossed "JinJii" text element on the surface.
-* The design features an integrated handle.
-* Suitable for 3D printing applications.
+![Gold-colored mug with a loop handle and raised JinJii wordmark](renders/cover.jpg)
+
+## Design notes
+
+The handle blends into the curved body, and the raised lettering follows the exterior surface. A gold finish highlights both features in the render.
+
+[Back to the gallery](../../README.md#model-gallery)

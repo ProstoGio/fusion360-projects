@@ -1,21 +1,13 @@
 # Impossible Cube
-A 3D-printed model of Escher's impossible cube illusion, my first Fusion 360 project.
 
----
+My first Fusion 360 project turns the impossible cube, an optical illusion associated with M. C. Escher, into a physical object.
 
-## Overview
+[Open STEP](impossible-cube.step) · [View STL](impossible-cube.stl)
 
-A physical rendition of M.C. Escher's impossible cube — an optical illusion where the geometry appears structurally inconsistent from certain viewing angles, despite being a fully valid 3D object.
+![Gray impossible cube viewed along the angle that makes its edges appear to intersect](renders/cover.jpg)
 
-## Files
+## Design notes
 
-| File | Description |
-|---|---|
-| `impossible-cube.stl` | Print-ready mesh, viewable directly in-browser on GitHub |
-| `impossible-cube.step` | Editable parametric model for use in other CAD software |
-| `render.png` | Render/photo of the finished model |
+From the intended viewing angle, the edges line up to suggest a cube with an impossible structure. The model was 3D printed to check that the illusion carried over to the physical piece.
 
-## Notes
-
-- Modeled entirely in Autodesk Fusion 360
-- 3D printed to verify the design translated correctly from screen to physical object
+[Back to the gallery](../../README.md#model-gallery)

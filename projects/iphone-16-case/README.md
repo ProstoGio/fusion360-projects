@@ -1,15 +1,13 @@
 # iPhone 16 Case
-A 3D-printable protective case designed for the iPhone 16 using Autodesk Fusion 360.
 
-## Overview
-This project serves as a CAD exploration for the iPhone 16 form factor. The model was developed in Autodesk Fusion 360 with the intent of achieving precise dimensional accuracy for a functional, handheld case.
+A protective shell modeled around the iPhone 16 form factor.
 
-## Files
-| File | Description |
-| :--- | :--- |
-| iphone-16-case.step | The master CAD assembly file for further modification. |
-| iphone-16-case.stl | The exported geometry ready for slicer software. |
+[Open STEP](iphone-16-case.step) · [View STL](iphone-16-case.stl)
 
-## Notes
-* Model dimensions are based on original design measurements; some minor variances in length may exist.
-* The design was created as a personal study in precision modeling for handheld hardware.
+![Rear perspective of the iPhone 16 case showing the camera opening and bottom cutouts](renders/cover.jpg)
+
+## Design notes
+
+The shell follows the phone’s rounded profile and provides openings for the camera and bottom edge. The model is based on design measurements, so check the overall length and cutout alignment against the phone before printing for fit.
+
+[Back to the gallery](../../README.md#model-gallery)

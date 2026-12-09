@@ -1,17 +1,13 @@
 # Simple Footwear
-A miniature footwear model created as a practice exercise in Autodesk Fusion 360.
 
-## Overview
-This project represents an initial attempt at modeling footwear geometry within Fusion 360. The design was developed using visual alignment to achieve proportional accuracy rather than precise measurement, and is intended as a miniature display figure rather than functional, human-scale footwear.
+A miniature slip-on shoe created as an introductory footwear modeling exercise.
 
-## Files
-| File | Description |
-| :--- | :--- |
-| footwear.stl | The 3D model exported for printing. |
-| footwear.step | The CAD source file for reference or editing. |
-| render.png | A visual preview of the footwear figure. |
+[Open STEP](simple-footwear.step) · [View STL](simple-footwear.stl)
 
-## Notes
-* The model was designed using manual visual alignment.
-* This is a miniature figure and is not sized for actual human wear.
-* Created as an introductory practice exercise in Fusion 360.
+![Perspective view of a miniature shoe with a rounded toe and open collar](renders/cover.jpg)
+
+## Design notes
+
+The toe, heel, and opening were shaped by eye to balance the proportions. The model is sized as a display piece.
+
+[Back to the gallery](../../README.md#model-gallery)

@@ -1,56 +1,62 @@
-# 🧊 Fusion360 Projects
+# Fusion 360 Portfolio
 
-A collection of 3D models and mechanical designs built in Autodesk Fusion 360 — from concept sketches to print-ready geometry.
+3D models by **Giorgi Jinjikhadze**, built in Autodesk Fusion 360. The collection spans product cases, footwear studies, everyday objects, and an optical illusion.
 
-Each project folder includes the exported model files, renders or photos, and a short write-up covering the design process and techniques used.
+## Model gallery
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="projects/ice-skating-boot/README.md"><img src="projects/ice-skating-boot/renders/thumbnail.jpg" alt="Side view of the modeled skate boot and blade"></a><br>
+      <strong><a href="projects/ice-skating-boot/README.md">Ice Skating Boot</a></strong><br>
+      Surface modeling from skate references.
+    </td>
+    <td width="50%" valign="top">
+      <a href="projects/telescope/README.md"><img src="projects/telescope/renders/thumbnail.jpg" alt="Perspective view of the telescope showing its stepped barrel and wide front opening"></a><br>
+      <strong><a href="projects/telescope/README.md">Telescope</a></strong><br>
+      A stepped barrel with three cylindrical sections.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="projects/iphone-16-case/README.md"><img src="projects/iphone-16-case/renders/thumbnail.jpg" alt="Rear perspective of the iPhone 16 case showing the camera opening and bottom cutouts"></a><br>
+      <strong><a href="projects/iphone-16-case/README.md">iPhone 16 Case</a></strong><br>
+      A protective shell with camera and port cutouts.
+    </td>
+    <td width="50%" valign="top">
+      <a href="projects/samsung-galaxy-buds-2-case/README.md"><img src="projects/samsung-galaxy-buds-2-case/renders/thumbnail.jpg" alt="Blue protective shell shown as separate lid and base pieces"></a><br>
+      <strong><a href="projects/samsung-galaxy-buds-2-case/README.md">Samsung Galaxy Buds 2 Case</a></strong><br>
+      A two-piece shell modeled from photographs.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="projects/golden-mug/README.md"><img src="projects/golden-mug/renders/thumbnail.jpg" alt="Gold-colored mug with a loop handle and raised JinJii wordmark"></a><br>
+      <strong><a href="projects/golden-mug/README.md">Golden Mug</a></strong><br>
+      An integrated handle and raised wordmark.
+    </td>
+    <td width="50%" valign="top">
+      <a href="projects/water-bottle/README.md"><img src="projects/water-bottle/renders/thumbnail.jpg" alt="Ribbed bottle rendered with its cap beside it"></a><br>
+      <strong><a href="projects/water-bottle/README.md">Water Bottle</a></strong><br>
+      A ribbed body with a threaded neck and cap.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="projects/impossible-cube/README.md"><img src="projects/impossible-cube/renders/thumbnail.jpg" alt="Gray impossible cube viewed along the angle that makes its edges appear to intersect"></a><br>
+      <strong><a href="projects/impossible-cube/README.md">Impossible Cube</a></strong><br>
+      A viewpoint-dependent illusion, built and printed.
+    </td>
+    <td width="50%" valign="top">
+      <a href="projects/simple-footwear/README.md"><img src="projects/simple-footwear/renders/thumbnail.jpg" alt="Perspective view of a miniature shoe with a rounded toe and open collar"></a><br>
+      <strong><a href="projects/simple-footwear/README.md">Simple Footwear</a></strong><br>
+      A miniature study in shoe proportions.
+    </td>
+  </tr>
+</table>
 
-## 📁 Structure
+## Model files
 
-Each project lives in its own folder under `projects/`:
+Each project page includes the full-size render, design notes, and two exports. **STEP** is for CAD import. **STL** is a mesh for slicers and 3D viewers.
 
-```
-projects/
-└── project-name/
-    ├── project-name.stl        → interactive preview (renders inline on GitHub)
-    ├── project-name.step        → editable, tool-agnostic CAD format
-    ├── Render.png         → screenshots or turntable renders
-    └── README.md         → design notes, techniques, and print details
-```
-
----
-
-## 🗂️ Projects
-
-<!-- PROJECTS:START -->
-| Project | Description | Preview |
-|---|---|---|
-| [Golden Mug](./projects/golden-mug) | A 3D-printable model of a mug featuring an embossed "JinJii" logo and an integrated handle. | [STL](./projects/golden-mug/golden-mug.stl) |
-| [Ice Skating Boot](./projects/ice-skating-boot) | A 3D model of an ice skating boot designed using surface modeling techniques. | [STL](./projects/ice-skating-boot/ice-skating-boot.stl) |
-| [Impossible Cube](./projects/impossible-cube) | A 3D-printed model of Escher's impossible cube illusion, my first Fusion 360 project. | [STL](./projects/impossible-cube/impossible-cube.stl) |
-| [iPhone 16 Case](./projects/iphone-16-case) | A 3D-printable protective case designed for the iPhone 16 using Autodesk Fusion 360. | [STL](./projects/iphone-16-case/iphone-16-case.stl) |
-| [Samsung Galaxy Buds 2 Case](./projects/samsung-galaxy-buds-2-case) | A protective 3D-printable case model designed for the Samsung Galaxy Buds 2 charging enclosure. | [STL](./projects/samsung-galaxy-buds-2-case/samsung-galaxy-buds-2-case.stl) |
-| [Simple Footwear](./projects/simple-footwear) | A miniature footwear model created as a practice exercise in Autodesk Fusion 360. | [STL](./projects/simple-footwear/simple-footwear.stl) |
-| [Water Bottle](./projects/water-bottle) | A 3D model of a standard water bottle featuring a functional cap and thread design. | [STL](./projects/water-bottle/water-bottle.stl) |
-<!-- PROJECTS:END -->
-
-
----
-
-## 🛠️ Tools
-
-- **Autodesk Fusion 360** — primary modeling environment
-- Exports provided in `.stl` (viewable directly on GitHub) and `.step` (for use in other CAD software)
-
----
-
-## 📜 License
-
-This repository is licensed under the [MIT License](./LICENSE) — feel free to reference or build on any design, with attribution.
-
----
-
-## 📡 Contact
-
-Open to collaboration, freelance work, or just talking design and engineering — reach out via the links on my [GitHub profile](https://github.com/ProstoGio).
+[MIT License](LICENSE) · [GitHub profile](https://github.com/ProstoGio)
